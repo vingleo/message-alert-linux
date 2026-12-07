@@ -1,0 +1,38 @@
+{
+  "api": {
+    "url": "https://zhipu.allspectrum.cn:9528/CRAC/app/exam_advice/examAdviceList",
+    "list_page_url": "https://zhipu.allspectrum.cn:9528/CRAC/crac/pages/list_examMsg.html",
+    "detail_page_url": "https://zhipu.allspectrum.cn:9528/CRAC/crac/pages/list_detail.html",
+    "pages_to_check": 3,
+    "page_size": 20,
+    "timeout_seconds": 20,
+    "verify_ssl": false
+  },
+  "filter": {
+    "exam_types": ["B"],
+    "only_active": true,
+    "city_keywords": []
+  },
+  "schedule": {
+    "interval_minutes": 30
+  },
+  "storage": {
+    "state_file": "state.json",
+    "log_file": "monitor.log"
+  },
+  "email": {
+    "enabled": false,
+    "smtp_host": "smtp.qq.com",
+    "smtp_port": 465,
+    "use_ssl": true,
+    "username": "your_email@qq.com",
+    "password": "your_smtp_auth_code",
+    "from_name": "CRAC B类考试监测助手",
+    "to_addrs": ["your_email@qq.com"]
+  },
+  "webhook": {
+    "enabled": false,
+    "url": "",
+    "type": "generic"
+  }
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run CRAC Class-B Exam Monitor every 30 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=30min
+Unit=crac-monitor.service
+
+[Install]
+WantedBy=timers.target

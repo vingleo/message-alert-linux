@@ -1,0 +1,13 @@
+[Unit]
+Description=CRAC Class-B Amateur Radio Exam Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/message-alert-linux
+Environment=LANG=en_US.UTF-8
+Environment=PYTHONIOENCODING=utf-8
+ExecStart=/usr/bin/python3 /opt/message-alert-linux/crac_monitor.py --once
+StandardOutput=journal
+StandardError=journal
